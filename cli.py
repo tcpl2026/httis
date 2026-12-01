@@ -139,8 +139,9 @@ def cards_db():
     yield db
     db.close()
 
-    # After making my first record, I found it did not help me to any great extent.
-    # Weeks later I had a new thought which aroused me to fresh endeavors, 
-    # only to find out that, 
-    # while it was an improvement over the first one, 
-    # it still did not give me the desired information.
+    # Successively new thoughts would come to mind, 
+    # and I would make a set of new records.
+    # Gradually, after making many of these, 
+    # I began to develop ideas I did not have before, 
+    # and each succeeding record I made began to shape itself into better form.
+    # But from the time I started to merge the time element with price movements, my records began to talk to me!
