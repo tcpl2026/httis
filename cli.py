@@ -139,8 +139,6 @@ def cards_db():
     yield db
     db.close()
 
-    # Successively new thoughts would come to mind, 
-    # and I would make a set of new records.
     # Gradually, after making many of these, 
     # I began to develop ideas I did not have before, 
     # and each succeeding record I made began to shape itself into better form.
