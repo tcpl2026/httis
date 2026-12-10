@@ -139,14 +139,6 @@ def cards_db():
     yield db
     db.close()
 
-always been my experience that I never benefited much from a move if I did not get in at somewhere near the beginning of that move.
-And the reason is that I missed the backlog of profit which is very necessary to provide the courage and patience to sit through a move until the end comes-and to stay through any minor reactions or rallies which were bound to occur from time to time before the movement had completed its course.
-
-Just as markets in time will give you a positive tip when to get in-if you have patience to wait-they will just as surely give you a tip-off when to get out.
-"Rome was not built in a day," and no real movement of importance ends in one day or in one week.
-It takes time for it to run its logical course.
-It is significant that a large part of a market movement occurs in the last forty-eight hours of a play, and that is the most important time to be in it.
-
-For example: Take a stock which has been in a Downward Trend for quite some time and reaches a low point of 40.
-Then it has a quick rally in a few days to 45, then it backs and fills for a week in a range of a few points, and then it starts to extend its rally until it reaches 49 1/2.
-The market becomes
+    # Each record thereafter I put together in a different way, 
+    # and these eventually enabled me to ascertain Pivotal Points 
+    # and in turn demonstrate how to use them profitably marketwise.
